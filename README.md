@@ -71,7 +71,3 @@ Execution instructions will be provided after the initial application is impleme
 
 Currently in the initial development and planning phase.
 
-## 10. Author
-
-Developed as an applied AI engineering project.
-
